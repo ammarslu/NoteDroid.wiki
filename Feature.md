@@ -10,4 +10,3 @@ Welcome to the NoteDroid wiki!
 - **Attachment Support:** Attach images and files to your notes for a comprehensive note-taking experience.
 - **Customizable Themes:** Personalize the app’s appearance with various themes and layout options.
 
-NoteDroid combines the convenience of digital note-taking with powerful features to enhance your productivity and organization.
