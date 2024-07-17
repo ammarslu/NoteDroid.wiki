@@ -1,4 +1,4 @@
-### NoteDroid: Usage
+NoteDroid: Usage
 
 1. **Creating a Note**
    - Tap "Add Note," enter the title and content, format text, and save.
