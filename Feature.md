@@ -1,4 +1,4 @@
-# With NoteDroid, you can:
+With NoteDroid, you can:
 
 - **Create and Organize Notes:** Easily create notes and organize them using folders, tags, and categories.
 - **Rich Text Formatting:** Customize your notes with bold, italic, underline, and other text formatting options.
