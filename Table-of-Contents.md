@@ -1,8 +1,8 @@
 
 NoteDroid: Note-Taking App Development Outline
 
-Features
-Screenshots
+# Features
+# Screenshots
 Installation
 Usage
 Platform
