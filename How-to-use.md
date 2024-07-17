@@ -36,4 +36,3 @@
 12. **Sync Settings and Notifications**
     - Adjust sync settings and enable/disable notifications in settings.
 
-By following these steps, users can efficiently utilize NoteDroid's features to manage their notes.
