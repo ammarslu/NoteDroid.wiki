@@ -1,5 +1,3 @@
-Installation
-
 1. **Requirements**
    - Android Studio 4.0 or higher
    - Gradle 6.0 or higher
