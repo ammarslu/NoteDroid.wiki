@@ -1,1 +1,0 @@
-![](https://1drv.ms/i/c/e425a103b4d82a9d/EdIoPmkwR3NGpWu9JvgrdyYBPdkQn51DGq_2o_Zj671UIw?e=CzwsMR)
